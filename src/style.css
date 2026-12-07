@@ -1,0 +1,90 @@
+/* VOICE: rolig arbeidsverktøy for lageret i Spring Logistikk sin profil.
+   IDEA: tollskjemaet på pulten: venstre side fylles ut, høyre side er arket som skrives ut.
+   PICTURE: forhåndsvisningen av selve dokumentet, tegnet fra samme PDF som lastes ned.
+   COLOUR: Spring-grønn #306F50, lys mint #EDF3F2, oransje #FA4615 for det som mangler. TYPE: Poppins.
+   LAYOUT: hvit menylinje med logo, grønt bånd med tittel og opplasting, så skjema og ark side om side. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111714);--ink:light-dark(#212427,#eef2f0);--mute:light-dark(#5d6661,#a7b2ac);--line:light-dark(#d7e1dd,#2c3a33);--soft:light-dark(#edf3f2,#18221d);--green:light-dark(#306f50,#5fb48a);--band:#306f50;--orange:light-dark(#fa4615,#ff7a52);--missbg:light-dark(#fff1ec,#3a1a10);--ok:light-dark(#306f50,#5fb48a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px max(4vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{height:38px;width:auto;color:light-dark(#212427,#eef2f0);display:block}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:9px 16px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;border-radius:300px}
+nav a:hover{color:var(--green)}
+nav a[aria-current]{background:var(--green);color:#fff}
+.hero{background:var(--band);color:#fff;padding:clamp(24px,4vw,44px) max(4vw,16px)}
+.hero-in{max-width:1400px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:center}
+@media(max-width:900px){.hero-in{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:0 0 8px;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+.sub{margin:0;max-width:52ch;color:#e3eee8}
+main{padding:22px max(4vw,16px) 56px;max-width:1450px}
+section[hidden]{display:none}
+button,.btn{font:inherit;font-weight:500;min-height:44px;padding:8px 20px;border:1.5px solid var(--green);background:var(--bg);color:var(--green);border-radius:300px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+button.pri{background:var(--green);color:#fff;border-color:var(--green)}
+button.pri::after,button.cta::after{content:"›";font-size:20px;line-height:1;margin-top:-2px}
+button.cta{background:var(--orange);border-color:var(--orange);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+button.sm{min-height:34px;padding:4px 12px;font-size:14px}
+button.x{border:0;min-height:34px;padding:4px 8px;color:var(--mute);background:transparent}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+input,textarea,select{font:inherit;font-size:16px;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:178px;resize:vertical;line-height:1.35}
+input.miss,textarea.miss{border-color:var(--orange);background:var(--missbg)}
+label{display:block;font-size:14px;font-weight:500;margin-bottom:4px}
+.drop{border:2px dashed rgba(255,255,255,.55);border-radius:16px;padding:20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:rgba(255,255,255,.08)}
+.drop.over{border-color:#fff;background:rgba(255,255,255,.18)}
+.drop p{margin:0;flex:1 1 260px;color:#e3eee8}.drop p strong{color:#fff}
+.hero button{border-color:#fff;color:#fff;background:transparent}
+.hero button.cta{background:var(--orange);border-color:var(--orange)}
+#status{min-height:24px;margin:0 0 10px;font-weight:500}
+#status.err{color:var(--orange)}
+.docs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}
+.docs button{min-height:38px}
+.docs button[aria-pressed=true]{background:var(--green);color:#fff}
+.work{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.work{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--soft);border-radius:16px;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:14px}
+h2{font-size:22px;margin:22px 0 8px;font-weight:600;color:var(--green)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th{font-size:13px;text-align:left;color:var(--mute);font-weight:500;padding:4px;border-bottom:2px solid var(--green);white-space:nowrap}
+td{padding:3px 2px;border-bottom:1px solid var(--line);vertical-align:middle}
+td input{padding:6px}
+td.num,th.num{text-align:right}
+td.num input{text-align:right}
+.amt{white-space:nowrap;text-align:right;padding-inline:6px;font-variant-numeric:tabular-nums}
+.lines input.w-q{width:70px}.lines input.w-hs{width:118px}.lines input.w-o{width:56px}.lines input.w-p{width:90px}
+.lines td:nth-child(2){min-width:190px}
+.total{display:flex;justify-content:space-between;gap:12px;padding:10px 4px;font-weight:600;font-size:18px;border-bottom:2px solid var(--green)}
+.missing{border-left:4px solid var(--orange);background:var(--missbg);padding:10px 14px;margin:14px 0;border-radius:0 12px 12px 0}
+.missing ul{margin:4px 0 0;padding-left:20px}
+.done{border-left:4px solid var(--ok);background:var(--soft);padding:10px 14px;margin:14px 0;border-radius:0 12px 12px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.sheet{position:sticky;top:12px}
+.sheet .paper{background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.15),0 12px 32px rgba(48,111,80,.18);aspect-ratio:210/297;overflow:hidden}
+.sheet canvas{width:100%;height:100%;display:block}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.note{font-size:14px;color:var(--mute)}
+.chip{display:inline-block;font-size:12px;padding:1px 8px;border-radius:300px;background:var(--soft);color:var(--green);margin-left:6px;white-space:nowrap}
+.chip.new{color:var(--orange);background:var(--missbg)}
+.from{font-size:12px;color:var(--mute);padding:0 4px}
+.chk{display:flex;gap:8px;align-items:center;font-weight:400;font-size:15px;margin-top:6px}.chk input{width:20px;height:20px;accent-color:var(--green)}
+.empty{padding:28px;border-radius:16px;background:var(--soft);color:var(--mute)}
+.saved{color:var(--ok);font-weight:500}
+@media(max-width:600px){table{font-size:13px}.sheet{position:static}.logo{height:30px}}
+@media(prefers-reduced-motion:no-preference){.spin::after{content:"";display:inline-block;width:12px;height:12px;margin-left:8px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:r .8s linear infinite;vertical-align:-1px}@keyframes r{to{transform:rotate(360deg)}}}
+/* Innlogging, arkiv og brukere */
+nav button.sm{margin-left:6px}
+.login{background:var(--bg);color:var(--ink);border-radius:16px;padding:20px 22px;display:grid;gap:10px;max-width:460px}
+.login h2{margin:0 0 4px}
+.login .actions{margin-top:4px}
+button.ghost{border-color:transparent;background:transparent;padding-inline:10px}
+.hero .login button.ghost{color:var(--green);border-color:transparent;background:transparent}
+.lmsg{margin:0;min-height:22px;font-size:14px;color:var(--orange)}.lmsg.ok{color:var(--ok)}
+#pending .actions button{border-color:#fff;color:#fff;background:transparent}
+#atable td,#utable td{padding:8px 4px}
+#atable tr.row{cursor:pointer}#atable tr.row:hover td{background:var(--soft)}

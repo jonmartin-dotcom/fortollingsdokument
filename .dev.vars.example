@@ -1,0 +1,2 @@
+# Kopier til .dev.vars for `wrangler dev`. I drift legges nøkkelen inn som Secret i Cloudflare.
+ANTHROPIC_API_KEY=

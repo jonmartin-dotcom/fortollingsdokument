@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tolldokument fra faktura</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<header class="top">
+  <svg class="logo" viewBox="0 25 1426 467" role="img" aria-label="Spring Logistikk"><g fill="currentColor"><g transform="translate(391.966 400.107)scale(1.04543)"><path d="M59.926 69.456v15.812H8.144V15.612h17.079v53.844z"/><path d="M122.644 70.018q6.592 0 10.75-2.672c2.77-1.781 4.8-4.148 6.094-7.11q1.935-4.453 1.937-9.796c0-3.563-.648-6.82-1.937-9.781q-1.94-4.436-6.094-7.11-4.159-2.685-10.75-2.687-6.61.002-10.766 2.687-4.16 2.674-6.093 7.11-1.923 4.439-1.922 9.78 0 5.344 1.922 9.798 1.934 4.438 6.093 7.11 4.156 2.67 10.766 2.671m0 15.813c-7.512 0-13.945-1.586-19.297-4.766-5.343-3.188-9.445-7.453-12.296-12.797q-4.265-8.03-4.265-17.828 0-9.78 4.265-17.797c2.852-5.352 6.954-9.625 12.297-12.812q8.028-4.782 19.297-4.782 11.374 0 19.344 4.781 7.968 4.784 12.234 12.813 4.266 8.017 4.266 17.797 0 9.798-4.266 17.828-4.266 8.016-12.234 12.797c-5.314 3.18-11.763 4.766-19.345 4.766"/><path d="M252.838 42.596v38.688q-6.269 2.391-13.61 3.593-7.331 1.187-13.25 1.188c-8.2 0-15.047-1.57-20.547-4.719q-8.25-4.734-12.406-12.75-4.158-8.027-4.156-17.812c0-6.676 1.476-12.707 4.437-18.094q4.437-8.076 13.25-12.86 8.825-4.78 22.032-4.78 4.435.001 10.359.624 5.92.627 10.469 1.875v17.406q-3.643-1.592-9.5-2.5c-3.907-.601-7.641-.906-11.203-.906q-9.001 0-13.954 2.344-4.956 2.332-6.89 6.656c-1.282 2.875-1.922 6.29-1.922 10.235q0 5.236 1.594 9.5 1.592 4.266 6.03 6.78 4.438 2.502 12.97 2.5c1.363 0 2.82-.054 4.375-.171q2.342-.17 4.843-.406V58.408h-14.797V42.595z"/><path d="M285.724 15.612h17.078v69.656h-17.078Z"/><path d="M334.438 83.565V67.518q2.718.673 6.875 1.14c2.77.305 5.672.547 8.703.735q4.56.282 8.547.281c5.313 0 9.086-.281 11.328-.844q3.36-.857 3.36-3.25 0-.573-.75-1.828-.738-1.248-3.813-2.843-3.082-1.593-10.125-3.063-2.625-.576-6.61-1.656-3.983-1.078-7.968-3.297-3.972-2.216-6.703-6.312-2.735-4.108-2.734-10.594c0-5.008 1.304-9.051 3.921-12.125q3.937-4.606 10.704-6.703 6.761-2.111 15.187-2.111 5.016 0 11.438.688 6.434.674 11.328 1.922v16.046q-2.286-.67-6.328-1.187a132 132 0 0 0-8.579-.797 141 141 0 0 0-8.656-.281c-5.086 0-8.48.305-10.187.906q-2.549.91-2.547 3.078 0 2.848 3.015 4.375 3.012 1.537 10.407 3.47 4.216 1.032 8.656 2.344 4.436 1.3 8.187 3.468 3.749 2.157 6.078 5.86 2.344 3.703 2.344 9.61 0 7.861-4.218 12.53c-2.805 3.106-6.594 5.36-11.376 6.766-4.779 1.406-10.132 2.11-16.045 2.11-3.493 0-7.438-.211-11.844-.625q-6.598-.623-11.595-1.766"/><path d="M417.056 15.612h58.048V31.44h-20.485v53.828h-17.078V31.44h-20.484Z"/><path d="M505.714 15.612h17.078v69.656h-17.078Z"/><path d="M557.834 15.612h17.079v32.672l22.421-32.672h21.172l-24.36 34.828 25.268 34.828h-20.939l-23.562-32.781v32.781h-17.08Z"/><path d="M646.374 15.612h17.079v32.672l22.421-32.672h21.172l-24.36 34.828 25.268 34.828h-20.939l-23.562-32.781v32.781h-17.08Z"/></g><path d="M.958 365.516V297.94q16.89 4.82 45.362 8.2 28.483 3.38 59.394 3.38 19.777.002 30.154-1.927 10.389-1.923 10.389-6.763 0-2.415-3.381-5.063-3.382-2.66-13.754-6.028c-6.919-2.254-17.136-4.508-30.662-6.763q-12.545-2.412-28.961-6.027c-10.935-2.418-21.472-6.199-31.608-11.353q-15.208-7.724-25.107-21.725-9.898-13.998-9.898-36.688c0-17.38 4.663-31.857 13.999-43.435q13.997-17.378 38.37-25.825 24.387-8.46 55.277-8.462 12.56.001 28.734 1.21 16.168 1.213 33.061 3.626 16.89 2.42 30.415 5.782v68.068q-9.653-3.381-26.314-6.028-16.65-2.659-35.236-4.1-18.588-1.454-35.005-1.454-18.819.002-26.789 2.173-7.973 2.174-7.971 6.517 0 6.275 12.79 8.935 12.804 2.647 33.552 6.518c16.735 2.9 32.506 6.68 47.305 11.354q22.211 6.994 36.214 21.48 13.998 14.474 14 41.98-.003 28.49-15.697 46.358-15.681 17.857-42.241 26.054c-17.7 5.464-37.485 8.2-59.362 8.2q-13.036 0-30.416-1.209a501 501 0 0 1-34.76-3.61Q15.428 368.9.96 365.516"/><path d="M332.101 252.56c0 19.308 4.827 33.47 14.49 42.487q14.486 13.511 39.579 13.509 31.375.002 44.17-16.645 12.789-16.662 12.789-39.35c0-15.128-4.263-28.235-12.79-39.335q-12.794-16.662-44.17-16.662-25.09.001-39.58 13.754-14.49 13.758-14.489 42.242m0 96.538V469.78h-72.396V252.56q0-34.27 14.718-62.025 14.715-27.766 43.188-44.414 28.485-16.66 69.522-16.66 42.488 0 70.958 17.38 28.486 17.383 42.961 45.378 14.489 27.997 14.49 59.85-.002 34.29-15.698 62.53-15.684 28.226-42.961 44.643-27.266 16.418-61.534 16.417c-13.843 0-25.996-2.415-36.459-7.236q-15.682-7.253-26.789-19.325"/><path d="M631.874 252.56v120.682h-72.396V253.05q0-34.284 15.436-62.285 15.45-27.993 45.133-44.643 29.696-16.66 72.658-16.66 3.853 0 9.164.734 5.322.722 10.634 1.682v69.995c-2.254-.326-5.154-.808-8.69-1.453q-5.31-.963-8.69-.964-35.725.002-49.495 15.207-13.756 15.21-13.754 37.897"/><path d="M747.255 131.878h72.413v241.364h-72.414Zm36.198-22.689q-19.309 0-30.66-12.3-11.337-12.312-11.337-29.697 0-16.889 11.337-29.19c7.567-8.208 17.789-12.316 30.66-12.316q19.797.002 30.66 12.316 10.862 12.301 10.864 29.19-.002 17.858-10.862 29.926-10.866 12.072-30.662 12.071"/><path d="M1126.673 252.56v120.682h-72.412V252.561q0-24.615-12.545-40.298c-8.363-10.463-21.08-15.699-38.142-15.699-17.053 0-29.77 5.236-38.142 15.699q-12.545 15.683-12.545 40.297v120.682h-72.396V252.561q0-34.27 14.473-62.27 14.487-27.996 42.242-44.413c18.499-10.946 40.625-16.418 66.368-16.418q39.105 0 66.614 16.418 27.52 16.416 41.997 44.414 14.487 28 14.49 62.269"/><path d="M1328.46 228.418q0-13.508-10.862-22.674c-7.245-6.117-18.912-9.18-35.005-9.18-16.087 0-27.75 3.063-34.991 9.18q-10.864 9.166-10.862 22.674-.002 13.527 10.862 22.705 10.862 9.163 34.99 9.163 24.14 0 35.006-9.164c7.24-6.117 10.862-13.688 10.862-22.704m-19.31 190.676q-.001-10.13-6.288-16.417-6.273-6.272-20.27-6.272-14.002 0-20.272 6.272-6.273 6.285-6.273 16.417 0 9.176 6.273 15.927 6.27 6.761 20.27 6.761t20.272-6.517c4.19-4.345 6.29-9.735 6.29-16.171m65.16 0q-.002 30.414-24.143 51.405-24.128 21.006-67.576 21.007-28.965 0-49.48-9.899-20.52-9.883-31.378-26.543c-7.245-11.1-10.862-23.09-10.862-35.97q0-24.129 15.681-42.96c10.462-12.546 25.352-21.073 44.659-25.582v-26.069q-41.508-8.196-64.196-34.745-22.69-26.559-22.689-61.32c0-18.337 4.663-34.99 13.999-49.952q13.996-22.446 40.542-35.725 26.56-13.28 63.724-13.28 39.103.002 66.629 14.963 17.852-8.688 33.29-10.618 15.45-1.926 24.633-1.928h18.818v58.414h-10.618q-5.312 0-10.617.244-5.313.232-11.108 1.684 7.252 16.417 7.252 36.198-.002 33.798-21.97 60.356-21.974 26.55-62.513 35.235v27.034q27.994 7.712 42.96 26.3 14.961 18.584 14.963 41.75"/><path d="M259.5 467.3h72.4v21.9h-72.4Z"/></g></svg>
+  <nav id="nav" hidden>
+    <a href="#lag" id="t-lag">Lag tolldokument</a>
+    <a href="#arkiv" id="t-arkiv">Arkiv</a>
+    <a href="#produkter" id="t-produkter">Produktregister</a>
+    <a href="#faste" id="t-faste">Faste opplysninger</a>
+    <a href="#brukere" id="t-brukere" hidden>Brukere</a>
+    <button class="sm" id="logout" title="Logg ut">Logg ut</button>
+  </nav>
+</header>
+
+<div id="auth" class="hero" hidden><div class="hero-in">
+  <div>
+    <h1>Tolldokument fra faktura</h1>
+    <p class="sub">Logg inn med samme konto som i bookingsystemet, eller opprett en ny. Nye brukere får tilgang når en administrator godkjenner dem.</p>
+  </div>
+  <form class="login" id="login">
+    <h2 id="l-title">Logg inn</h2>
+    <div id="l-name-row" hidden><label for="l-name">Navn</label><input id="l-name" autocomplete="name"></div>
+    <div id="l-email-row"><label for="l-email">E-post</label><input id="l-email" type="email" autocomplete="email" required></div>
+    <div id="l-pw-row"><label for="l-pw" id="l-pw-label">Passord</label><input id="l-pw" type="password" autocomplete="current-password" minlength="8" required></div>
+    <p id="l-msg" class="lmsg" role="status"></p>
+    <div class="actions">
+      <button class="cta" id="l-submit">Logg inn</button>
+      <button type="button" class="ghost" id="l-mode-up">Opprett konto</button>
+      <button type="button" class="ghost" id="l-mode-reset">Glemt passord</button>
+      <button type="button" class="ghost" id="l-mode-in" hidden>Tilbake til innlogging</button>
+    </div>
+  </form>
+</div></div>
+
+<div id="pending" class="hero" hidden><div class="hero-in">
+  <div>
+    <h1>Venter på tilgang</h1>
+    <p class="sub">Du er logget inn som <strong id="p-email"></strong>, men har ikke fått tilgang til tolldokumenter ennå. Be en administrator gi deg tilgang under «Brukere», og last siden på nytt.</p>
+  </div>
+  <div class="actions"><button id="p-reload">Last på nytt</button><button id="p-logout">Logg ut</button></div>
+</div></div>
+
+<div id="app" hidden>
+<div class="hero" id="hero"><div class="hero-in">
+  <div>
+    <h1>Tolldokument fra faktura</h1>
+    <p class="sub">Last opp fakturaen. Claude leser den og fyller ut det som står der. Felt markert med oransje må fylles inn for hånd før dokumentet skrives ut.</p>
+  </div>
+  <div class="drop" id="drop">
+    <p><strong>Slipp fakturaen her</strong> eller velg fil. PDF eller bilde. Én PDF kan inneholde flere fakturaer, og hver faktura blir et eget tolldokument.</p>
+    <input type="file" id="file" accept="application/pdf,image/jpeg,image/png,image/webp" hidden>
+    <button class="cta" id="pick">Velg faktura</button>
+    <button id="blank">Tomt dokument</button>
+  </div>
+</div></div>
+<main>
+<section id="v-lag">
+  <div id="status" role="status"></div>
+  <button id="stop" class="sm" hidden>Avbryt</button>
+  <div class="docs" id="docs"></div>
+  <div id="editor"><div class="empty">Ingen dokumenter ennå. Last opp en faktura, eller start med et tomt dokument.</div></div>
+</section>
+
+<section id="v-arkiv" hidden>
+  <h2>Arkiv</h2>
+  <p class="note">Alle tolldokumenter som er lastet ned eller skrevet ut, med nyeste først. Åpne et dokument for å endre det eller skrive det ut på nytt.</p>
+  <div class="actions" style="margin-top:0"><input id="a-search" type="search" placeholder="Søk på mottaker eller Fortollings NO" style="max-width:360px"></div>
+  <div class="scroll"><table class="lines" id="atable">
+    <thead><tr><th>Fortollings NO</th><th>Dato</th><th>Varemottaker</th><th class="num">Total SEK</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p id="amsg" class="note"></p>
+</section>
+
+<section id="v-produkter" hidden>
+  <h2>Produktregister</h2>
+  <p class="note">Intern pris fra Immitec Norge, tollnummer og opprinnelsesland. Produktene kjennes igjen på artikkelnummer og på navnene de har hatt på tidligere fakturaer. Registeret oppdateres automatisk hver gang et ferdig dokument lastes ned. La prisen stå tom hvis den ikke er kjent.</p>
+  <div class="scroll"><table class="lines" id="ptable">
+    <thead><tr><th>Art.nr.</th><th>Navn på tolldokument</th><th>Navn på faktura</th><th class="num">Intern pris SEK</th><th>Land</th><th>Tollnr.</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <div class="actions"><button id="padd">Legg til produkt</button><button class="pri" id="psave">Lagre register</button><span id="pmsg" class="note" style="align-self:center"></span></div>
+</section>
+
+<section id="v-faste" hidden>
+  <h2>Faste opplysninger</h2>
+  <p class="note">Dette brukes i alle nye dokumenter og kan endres per dokument.</p>
+  <div class="grid3">
+    <div><label for="f-sender">Avsender</label><textarea id="f-sender"></textarea></div>
+    <div><label for="f-invoiceTo">Fakturamottaker</label><textarea id="f-invoiceTo"></textarea></div>
+  </div>
+  <div class="grid">
+    <div><label for="f-terms">Leveringsbetingelse</label><input id="f-terms"></div>
+    <div><label for="f-tollkreditt">Tollkredittnr.</label><input id="f-tollkreditt"></div>
+    <div><label for="f-eori">EORI-nr.</label><input id="f-eori"></div>
+    <div><label for="f-hs">Standard tollnr.</label><input id="f-hs"></div>
+    <div><label for="f-next">Neste Fortollings NO</label><input id="f-next" inputmode="numeric"></div>
+  </div>
+  <p class="note">Hvert dokument som lastes ned uten eget nummer i «Shipping no.», får neste nummer i serien automatisk. Endre tallet her bare hvis serien skal hoppe til et annet nummer.</p>
+  <div class="actions"><button class="pri" id="fsave">Lagre faste opplysninger</button><span id="fmsg" class="note" style="align-self:center"></span></div>
+</section>
+
+<section id="v-brukere" hidden>
+  <h2>Brukere</h2>
+  <p class="note">Nye brukere oppretter konto på innloggingssiden (eller bruker kontoen fra bookingsystemet) og får tilgang når du gir dem en rolle her. Tilgangen her gjelder bare tolldokumenter.</p>
+  <div class="scroll"><table class="lines" id="utable">
+    <thead><tr><th>Navn</th><th>E-post</th><th>Rolle</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p id="umsg" class="note"></p>
+</section>
+</main>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
