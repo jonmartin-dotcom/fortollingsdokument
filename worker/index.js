@@ -26,7 +26,7 @@ async function handleRead(request, env) {
   if (!token) return json({ error: 'Du må logge inn.' }, 401)
   const r = await role(env, token)
   if (r !== 'admin' && r !== 'user') return json({ error: 'Du har ikke tilgang. Be en administrator gi deg tilgang.' }, 403)
-  if (!env.ANTHROPIC_API_KEY) return json({ error: 'Lesing av faktura er ikke satt opp ennå (mangler ANTHROPIC_API_KEY i Cloudflare). Du kan fortsatt lage et tomt dokument.' }, 503)
+  if (!env.ANTHROPIC_API_KEY) return json({ error: 'Lesing av faktura er ikke satt opp ennå: Workeren finner ikke ANTHROPIC_API_KEY. Legg den inn i Cloudflare under Settings → Variables and secrets (ikke under Build). Du kan fortsatt lage et tomt dokument.' }, 503)
 
   if (Number(request.headers.get('content-length') || 0) > MAX_BYTES * 1.4) return json({ error: 'Filen er for stor (maks 30 MB).' }, 413)
   let body

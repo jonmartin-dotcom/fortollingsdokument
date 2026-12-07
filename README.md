@@ -46,7 +46,7 @@ Supabase-adressen og den offentlige nøkkelen er bygget inn i koden (`src/config
 ### 3. Claude (lesing av fakturaer)
 
 1. Lag en konto på [platform.claude.com](https://platform.claude.com), legg inn betalingskort under **Billing**, og lag en nøkkel under **API Keys**.
-2. I Cloudflare: åpne Workeren **fortollingsdokument → Settings → Variables and secrets → Add**. Velg type **Secret**, navn `ANTHROPIC_API_KEY`, lim inn nøkkelen og klikk **Deploy**.
+2. I Cloudflare: åpne Workeren **fortollingsdokument → Settings → Variables and secrets → Add**. Velg type **Secret**, navn `ANTHROPIC_API_KEY`, lim inn nøkkelen og klikk **Deploy**. Bruk den øverste **Variables and secrets** under Settings, ikke den under **Build**: variabler under Build finnes bare mens siden bygges.
 
 Nøkkelen ligger bare i Workeren og sendes aldri til nettleseren. Bare innloggede brukere med tilgang kan bruke den.
 
